@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Gestion des Permissions</title>
+    <style>
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height:100vh; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .navbar { box-shadow:0 2px 10px rgba(0,0,0,0.1); }
+        .navbar-brand h2 { margin:0; color:#667eea!important; }
+        .nav-link h4 { margin:0; color:#333; font-size:18px; font-weight:500; transition:color .3s; }
+        .nav-link:hover h4 { color:#667eea; }
+        .content-section { background:white; border-radius:15px; padding:40px; box-shadow:0 10px 40px rgba(0,0,0,0.2); margin:40px 0; }
+        .content-section h1 { color:#333; font-weight:700; margin-bottom:30px; font-size:32px; }
+        .form-label { color:#333; font-weight:600; margin-bottom:10px; }
+        .form-control { border-radius:8px; border:1px solid #e0e0e0; padding:12px; font-size:14px; }
+        .form-control:focus { border-color:#667eea; box-shadow:0 0 0 .2rem rgba(102,126,234,.25); }
+        .btn-primary { background:linear-gradient(135deg,#667eea 0%,#764ba2 100%); border:none; padding:12px 30px; border-radius:8px; font-weight:600; margin-top:20px; transition:transform .2s,box-shadow .2s; }
+        .btn-primary:hover { transform:translateY(-2px); box-shadow:0 5px 20px rgba(102,126,234,.4); color:white; }
+    </style>
+</head> 
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Accueil.html"><h2>Gestion des Rôles et permissions</h2></a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#DAVE" aria-controls="DAVE" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="DAVE">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-auto">
+                    <li class="nav-item"><a href="Rôle.html" class="nav-link"><h4>Rôles</h4></a></li>
+                    <li class="nav-item"><a href="Permission.html" class="nav-link"><h4>Permissions</h4></a></li>
+                    <li class="nav-item"><a href="Utilisateur.html" class="nav-link"><h4>Utilisateurs</h4></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="content-section">
+            <h1>Gestion des Permissions</h1>
+            <form>
+                <div class="mb-3">
+                    <label for="permission" class="form-label">Permission</label>
+                    <input type="text" id="permission" class="form-control" placeholder="Entrez le nom de la permission" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Créer</button>
+            </form>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
